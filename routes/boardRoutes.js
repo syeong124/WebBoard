@@ -77,5 +77,14 @@ router.route("/edit/:idx")
 
 });
 
+//글 삭제
+router.route('/del/:idx')
+.get(async (req,res)=>{
+    let idx = req.params.idx;
+    return res.render('del');
+})
+.post(async (req,res)=>{
+    let idx =req.params.idx;
+});
 
 module.exports =router;
